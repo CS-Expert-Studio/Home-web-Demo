@@ -1,0 +1,111 @@
+/* Images slider  */
+
+.imgSlider{
+ 
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+
+/* from chat gpt  */
+
+.slider {
+    width: 98%;
+    /* max-width: 850px; */
+    padding: 2px;
+    height: 440px;
+    max-width: fit-content;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 2px solid #550000;
+    box-shadow: 0 0 25px #A855F755;
+}
+
+.slides {
+    display: flex;
+    height: 100%;
+    transition: transform 0.6s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 35px 20px;
+    color: white;
+    text-align: center;
+    background: linear-gradient(transparent, #000D);
+}
+
+.caption h2 {
+    font-size: 30px;
+    color: #C084FC;
+    text-shadow: 0 0 12px #A855F7;
+}
+
+.caption p {
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #000000;
+    color: white;
+    border: none;
+    padding: 13px 17px;
+    font-size: 22px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
+
+.dots {
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+    display: flex;
+    gap: 8px;
+    z-index: 6;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+.dot.active {
+    opacity: 1;
+    background: #7e00fc;
+    box-shadow: 0 0 10px #7d00fb;
+}
+
+@media(max-width: 600px) {
+    .slider { height: 280px; }
+    .caption h2 { font-size: 22px; }
+}
+
+/* from chat gpt */

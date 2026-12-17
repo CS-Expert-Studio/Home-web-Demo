@@ -1,0 +1,191 @@
+*{
+    padding: 00;
+    margin: 00;
+    box-sizing: border-box;
+    
+}
+
+body{
+    background: linear-gradient(90deg,black,rgb(12, 0, 9),black);
+    color:white;
+    font-family: 'Share tech Mono',vt323;
+}
+
+header{
+    background-color: rgb(4, 4, 4);
+    border: 0.001px solid rgb(62, 0, 0);
+    border-left-color: rgb(198, 0, 0);
+    border-left-width: 1px;
+    padding: 9px 5px 50px 2px;
+    margin: 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    
+} 
+
+.Profile img,.Profile div{
+    border: 0.1px solid rgb(72, 0, 0);
+    margin-right: 9px;
+    background-color: #010022;
+}
+#Container{
+    width: 97vw;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    /* border: 5px solid green; */
+}
+
+.Profile{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 10px;
+    /* background-color: rgb(102, 0, 255); */
+    padding: 3px;
+}
+.Profile div{
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 50px;
+    width: 180px;
+}
+.Name{
+    
+    display: flex;
+    justify-content: space-evenly; 
+    text-shadow: 7px 7px 20px rgba(135, 0, 246, 0.437);
+    /* text-shadow: 0 0 7px rgb(255, 0, 0),
+                 0 0 20px rgb(0, 4, 61); */
+}
+.studio{
+    display: inline-block;
+    background: linear-gradient(
+        to right,
+        rgb(1, 255, 225),
+        rgb(231, 0, 247),
+        rgb(255, 0, 0)
+        );
+        -webkit-background-clip:text;
+        background-clip:text;
+        color:transparent
+    
+}
+
+.tagline{
+    position: relative;
+    top: -7px;
+    background: linear-gradient(
+        to right,
+        rgb(1, 255, 225),
+        cyan,
+        white,
+        white,
+        rgb(255, 0, 0),
+        red
+        );
+        -webkit-background-clip:text;
+        background-clip:text;
+        color:transparent
+    
+}
+
+
+/* Nav Bar a tag styles */
+
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 11px;
+    background-color: #260000e0;
+    border-radius: 9px;
+    width: 99vw;
+    padding: 12px;
+    overflow: visible;
+}
+nav a,.buy-btn,.search_icon{
+    background-color: black;
+    border-radius: 999px;
+    color: #ff0000;    
+    padding: 2px 7px 0px 7px;
+    text-decoration: none;
+    border-width: 0px;
+    font-family: 'Share tech Mono',vt323;
+    letter-spacing: 2.3px;
+    font-weight: bold;
+    font-size: small;
+    transition:transform 0.3s ease;
+    
+}
+
+nav a:hover{
+    position: relative;
+    top: -3px;
+    color: #00ff00;
+    padding: 0px 7px 3px 7px;
+    text-shadow: -2px 1px 1px black;
+    background-color: #01fe0148;
+    border-radius: 999px;
+    transform: scale(1.01);
+    
+}
+
+.search_icon{
+    height: 33px;
+    border: 0.01px solid red;
+    font-size: 18.5px;
+    position: relative;
+    top: 2px;
+    left: 9px;
+    outline: none;
+}
+.search_icon:hover{
+    border: 0.01px solid green;
+    color: green;
+    background-color: rgba(0, 34, 0, 0.767);
+}
+.search{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search input{
+    color: white;
+    background-color: black;
+    border: 0.01px solid red;
+    border-radius: 7px;
+    padding: 5px;
+
+}
+
+.search input:focus{
+    border-color: green;
+    outline: none;
+    box-shadow: none;
+}
+
+/* .buy-btn{
+    color: rgb(129, 1, 12);
+    background-color: ;
+    padding: 0px 13px;
+    border: none;
+    border-radius: 7px;
+    font-size: 21px;
+    cursor: pointer;
+    position: relative;
+    top: 4px;
+} */
+
+.buy-btn:hover{
+     color: #00ff00;
+    background-color: #01fe0148;
+    /* scale: 0.99; */
+}
+

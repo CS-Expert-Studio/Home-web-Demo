@@ -4,26 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=, initial-scale=1.0">
     <title>Cs_Expert_Studio</title>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="sysle.css">
+    <link rel="stylesheet" href="slider.css">
+    <script src="script.js"defer></script>
 </head>
 <body>
     
     <header>
         <section class="topBar">
             <div id="Container">
-
+<!-- Profile Img and Logo -->
                 <section class="Profile">
-                    <img src="logo.png" alt="Avtar" width="70px">
-                    <h1>CS_Expert_Studio</h1>
+                    <img src="logo.png" alt="Avtar" width="50px">
+                    <div>
+                    <h1 class="Name"><span class="studio">CS→</span>Expert <span class="studio">&nbsp Studio</span></h1>
+                    <p class="tagline">Design • Develop • Deliver</p>
+                    </div>
                 </section>
 
+                <section class="search">
+                    <input type="search" placeholder="www.Cs_Expert_Studio.com">
+                    <button class="search_icon"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </section>
+<!-- Nav bar all quick link here -->
                 <section class="navBar">
-                    <div id="Container">
-                        <a href="#">link 1</a>
-                        <a href="#">link 1</a>
-                        <a href="#">link 1</a>
-                        <a href="#">link 1</a>
-                        
-                    </div>
+                    <nav>
+                        <a href="#">ABOUT</a> |
+                        <a href="#">CONTACKT</a> |
+                        <a href="#Web_card">WEBSITE</a>|
+                        <button class="buy-btn">
+                         <i class="fa-solid fa-cart-shopping"></i> Buy Now </button>
+                    </nav>
                 </section>
 
             </div>
@@ -36,15 +49,78 @@
 
         <section class="imgSlider">
             <!-- Images slider -->
+
+<!-- from chat gpt start -->
+
+            <div class="slider">
+
+    <div class="slides" id="slides">
+
+        <div class="slide">
+            <img src="red.png" alt="Design 1">
+            <div class="caption">
+                <h2>Creative Design</h2>
+                <p>Design • Develop • Deliver</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="text-kali.jpg" alt="Design 2">
+            <div class="caption">
+                <h2>Modern Technology</h2>
+                <p>Innovation Starts Here</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="blue.png" alt="Design 3">
+            <div class="caption">
+                <h2>Expert Creativity</h2>
+                <p>Build Your Digital Future</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="black-box.png" alt="Design 4">
+            <div class="caption">
+                <h2>Expert Creativity</h2>
+                <p>Build Your Digital Future</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="doted-kali-linux.jpg" alt="Design 5">
+            <div class="caption">
+                <h2>Expert Creativity</h2>
+                <p>Build Your Digital Future</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="btn prev" onclick="moveSlide(-1)">❮</button>
+    <button class="btn next" onclick="moveSlide(1)">❯</button>
+
+    <div class="dots" id="dots"></div>
+
+</div>
+
+
+
+<!-- from chat gpt end -->
+
         </section>
 
-        <section id="Web_card">
 
-            <span id="Main_card">
 
-                <!-- Web 1 -->
+        <!-- Web 1 -->
+        <section id="Web_cards">
 
-            </span>
+            <div id="Main_card">
+
+                
+
+            </div>
 
         </section>
 
